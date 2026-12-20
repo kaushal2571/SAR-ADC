@@ -1,7 +1,7 @@
-Running: xsim.dir/sar_controller_behav/xsimk.exe -simmode gui -wdb sar_controller_behav.wdb -simrunnum 0 -socket 57324
+Running: xsim.dir/sar_controller_behav/xsimk.exe -simmode gui -wdb sar_controller_behav.wdb -simrunnum 0 -socket 59411
 Design successfully loaded
-Design Loading Memory Usage: 19280 KB (Peak: 19280 KB)
-Design Loading CPU Usage: 46 ms
+Design Loading Memory Usage: 19260 KB (Peak: 19260 KB)
+Design Loading CPU Usage: 140 ms
 Simulation completed
-Simulation Memory Usage: 19984 KB (Peak: 19984 KB)
-Simulation CPU Usage: 77 ms
+Simulation Memory Usage: 20032 KB (Peak: 20032 KB)
+Simulation CPU Usage: 203 ms
